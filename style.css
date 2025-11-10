@@ -1,0 +1,139 @@
+/* Basic Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Background */
+body {
+  background: linear-gradient(135deg, #001f3f, #3b0078, #480ca8, #5f0f40);
+  background-size: 400% 400%;
+  animation: gradientShift 10s ease infinite;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  min-height: 100vh;
+  color: #fff;
+}
+
+/* Wrapper */
+.wrapper {
+  width: 90%;
+  max-width: 420px;
+  text-align: center;
+}
+
+/* Card Design */
+.card {
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 20px;
+  padding: 35px 25px;
+  box-shadow: 0 0 25px rgba(95, 15, 64, 0.45);
+  backdrop-filter: blur(12px);
+  animation: fadeIn 1.2s ease;
+}
+
+/* Profile Image */
+.profile-pic {
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  overflow: hidden;
+  margin: 0 auto 20px;
+  border: 3px solid #b5179e;
+  box-shadow: 0 0 25px rgba(181, 23, 158, 0.6);
+}
+
+.profile-pic img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Heading */
+h1 {
+  font-size: 1.6rem;
+  background: linear-gradient(90deg, #8ecae6, #ffb703);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.subs {
+  font-size: 0.9rem;
+  color: #b8d0eb;
+  margin-bottom: 20px;
+}
+
+/* About */
+.about {
+  font-size: 0.9rem;
+  line-height: 1.6;
+  color: #f2f2f2;
+  margin-bottom: 25px;
+}
+
+.about strong {
+  color: #ffb703;
+}
+
+/* Timer */
+.timer-container p {
+  font-size: 0.9rem;
+  color: #b8d0eb;
+}
+
+#timer {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #ffd166;
+  margin-top: 5px;
+}
+
+/* Join Button */
+#joinBtn {
+  background: linear-gradient(90deg, #7209b7, #f72585);
+  border: none;
+  color: #fff;
+  font-weight: 700;
+  font-size: 1.8rem;
+  padding: 12px 35px;
+  border-radius: 40px;
+  cursor: pointer;
+  transition: all 0.4s ease;
+  animation: fadePulse 1.8s infinite alternate;
+}
+
+#joinBtn:hover {
+  transform: scale(1.08);
+  box-shadow: 0 0 25px rgba(247, 37, 133, 0.6);
+}
+
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(40px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadePulse {
+  from { opacity: 0.7; transform: scale(1); }
+  to { opacity: 1; transform: scale(1.05); }
+}
+
+@keyframes gradientShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  h1 { font-size: 1.3rem; }
+  .about { font-size: 0.85rem; }
+  #joinBtn { padding: 10px 25px; font-size: 0.9rem; }
+}
